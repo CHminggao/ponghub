@@ -2,18 +2,6 @@
   "My Pages": {
     "service_history": [
       {
-        "time": "2026-11-28T14:53:51Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-11-28T23:13:19Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-11-29T05:01:06Z",
-        "status": "all"
-      },
-      {
         "time": "2026-11-29T14:53:01Z",
         "status": "all"
       },
@@ -32,25 +20,14 @@
       {
         "time": "2026-12-01T08:28:04Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-02T09:57:00Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-11-28T14:53:52Z",
-          "status": "all",
-          "response_time": 1075
-        },
-        {
-          "time": "2026-11-28T23:13:20Z",
-          "status": "all",
-          "response_time": 1013
-        },
-        {
-          "time": "2026-11-29T05:01:06Z",
-          "status": "all",
-          "response_time": 925
-        },
         {
           "time": "2026-11-29T14:53:02Z",
           "status": "all",
@@ -75,24 +52,17 @@
           "time": "2026-12-01T08:28:05Z",
           "status": "all",
           "response_time": 1090
+        },
+        {
+          "time": "2026-12-02T09:57:01Z",
+          "status": "all",
+          "response_time": 914
         }
       ]
     }
   },
   "My Services": {
     "service_history": [
-      {
-        "time": "2026-11-28T14:53:54Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-11-28T23:13:22Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-11-29T05:01:07Z",
-        "status": "all"
-      },
       {
         "time": "2026-11-29T14:53:03Z",
         "status": "all"
@@ -112,25 +82,14 @@
       {
         "time": "2026-12-01T08:28:06Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-02T09:57:02Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-11-28T14:53:55Z",
-          "status": "all",
-          "response_time": 276
-        },
-        {
-          "time": "2026-11-28T23:13:22Z",
-          "status": "all",
-          "response_time": 191
-        },
-        {
-          "time": "2026-11-29T05:01:08Z",
-          "status": "all",
-          "response_time": 200
-        },
         {
           "time": "2026-11-29T14:53:03Z",
           "status": "all",
@@ -155,6 +114,11 @@
           "time": "2026-12-01T08:28:07Z",
           "status": "all",
           "response_time": 212
+        },
+        {
+          "time": "2026-12-02T09:57:03Z",
+          "status": "all",
+          "response_time": 231
         }
       ]
     }
