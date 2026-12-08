@@ -2,10 +2,6 @@
   "My Pages": {
     "service_history": [
       {
-        "time": "2026-12-05T15:00:59Z",
-        "status": "all"
-      },
-      {
         "time": "2026-12-05T23:42:38Z",
         "status": "all"
       },
@@ -32,15 +28,14 @@
       {
         "time": "2026-12-08T09:23:49Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-08T22:55:53Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-12-05T15:01:00Z",
-          "status": "all",
-          "response_time": 1042
-        },
         {
           "time": "2026-12-05T23:42:39Z",
           "status": "all",
@@ -75,16 +70,17 @@
           "time": "2026-12-08T09:23:50Z",
           "status": "all",
           "response_time": 1046
+        },
+        {
+          "time": "2026-12-08T22:55:54Z",
+          "status": "all",
+          "response_time": 1303
         }
       ]
     }
   },
   "My Services": {
     "service_history": [
-      {
-        "time": "2026-12-05T15:01:02Z",
-        "status": "all"
-      },
       {
         "time": "2026-12-05T23:42:40Z",
         "status": "all"
@@ -112,15 +108,14 @@
       {
         "time": "2026-12-08T09:23:51Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-08T22:55:55Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-12-05T15:01:02Z",
-          "status": "all",
-          "response_time": 235
-        },
         {
           "time": "2026-12-05T23:42:41Z",
           "status": "all",
@@ -155,6 +150,11 @@
           "time": "2026-12-08T09:23:52Z",
           "status": "all",
           "response_time": 261
+        },
+        {
+          "time": "2026-12-08T22:55:56Z",
+          "status": "all",
+          "response_time": 245
         }
       ]
     }
