@@ -36,6 +36,10 @@
       {
         "time": "2026-12-24T04:32:13Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-24T13:03:56Z",
+        "status": "all"
       }
     ],
     "endpoints": {
@@ -84,6 +88,11 @@
           "time": "2026-12-24T04:32:14Z",
           "status": "all",
           "response_time": 646
+        },
+        {
+          "time": "2026-12-24T13:03:57Z",
+          "status": "all",
+          "response_time": 573
         }
       ]
     }
@@ -124,6 +133,10 @@
       },
       {
         "time": "2026-12-24T04:32:15Z",
+        "status": "all"
+      },
+      {
+        "time": "2026-12-24T13:03:58Z",
         "status": "all"
       }
     ],
@@ -173,6 +186,11 @@
           "time": "2026-12-24T04:32:16Z",
           "status": "all",
           "response_time": 213
+        },
+        {
+          "time": "2026-12-24T13:03:58Z",
+          "status": "all",
+          "response_time": 189
         }
       ]
     }
