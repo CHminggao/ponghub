@@ -2,14 +2,6 @@
   "My Pages": {
     "service_history": [
       {
-        "time": "2026-12-24T22:24:56Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-12-25T04:12:09Z",
-        "status": "all"
-      },
-      {
         "time": "2026-12-25T12:55:38Z",
         "status": "all"
       },
@@ -40,20 +32,14 @@
       {
         "time": "2026-12-27T21:46:57Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-28T04:16:50Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-12-24T22:24:56Z",
-          "status": "all",
-          "response_time": 1238
-        },
-        {
-          "time": "2026-12-25T04:12:09Z",
-          "status": "all",
-          "response_time": 714
-        },
         {
           "time": "2026-12-25T12:55:40Z",
           "status": "all",
@@ -93,20 +79,17 @@
           "time": "2026-12-27T21:46:58Z",
           "status": "all",
           "response_time": 772
+        },
+        {
+          "time": "2026-12-28T04:16:51Z",
+          "status": "all",
+          "response_time": 751
         }
       ]
     }
   },
   "My Services": {
     "service_history": [
-      {
-        "time": "2026-12-24T22:24:58Z",
-        "status": "all"
-      },
-      {
-        "time": "2026-12-25T04:12:10Z",
-        "status": "all"
-      },
       {
         "time": "2026-12-25T12:55:41Z",
         "status": "all"
@@ -138,20 +121,14 @@
       {
         "time": "2026-12-27T21:46:59Z",
         "status": "all"
+      },
+      {
+        "time": "2026-12-28T04:16:52Z",
+        "status": "all"
       }
     ],
     "endpoints": {
       "https://www.mdlpro.cn": [
-        {
-          "time": "2026-12-24T22:24:58Z",
-          "status": "all",
-          "response_time": 210
-        },
-        {
-          "time": "2026-12-25T04:12:11Z",
-          "status": "all",
-          "response_time": 237
-        },
         {
           "time": "2026-12-25T12:55:42Z",
           "status": "all",
@@ -191,6 +168,11 @@
           "time": "2026-12-27T21:46:59Z",
           "status": "all",
           "response_time": 187
+        },
+        {
+          "time": "2026-12-28T04:16:52Z",
+          "status": "all",
+          "response_time": 172
         }
       ]
     }
